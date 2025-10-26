@@ -1,0 +1,15 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "deployer": "0x9f9ba17074C87177Edd7A3979906228a42F9d937",
+  "timestamp": "2025-10-26T05:12:38.283Z",
+  "contracts": {
+    "MetaNodeToken": "0x8f39dB026eEC7734F6E9BF2614bd0feA20f715bd",
+    "MockERC20": "0xf2191A4eB33DB43A9eA1D4f42316134bCa64E7F7",
+    "StakePool": "0xfc4ef57FF46eD91aA6597F2b2Ce81099d9B4aff4"
+  },
+  "config": {
+    "metaNodePerBlock": "10000000000000000000",
+    "rewardAmount": "5000000000000000000000000"
+  }
+}

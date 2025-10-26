@@ -1,0 +1,19 @@
+console.log("质押量:", ethers.formatEther(userInfo.stAmount), "TST");
+const userInfo = await stakePool.getUserInfo(1, (await ethers.getSigners())[0].address);
+console.log("✅ 质押成功！");
+await stakeTx.wait();
+const stakeTx = await stakePool.stake(1, ethers.parseEther("100"));
+console.log("✅ 授权成功");
+await approveTx.wait();
+const approveTx = await mockToken.approve(await stakePool.getAddress(), ethers.parseEther("100"));
+console.log("✅ 铸造了 1000 TST");
+await mintTx.wait();
+const mintTx = await mockToken.mint((await ethers.getSigners())[0].address, ethers.parseEther("1000"));
+const mockToken = await ethers.getContractAt("MockERC20", "0xf2191A4eB33DB43A9eA1D4f42316134bCa64E7F7");
+const stakePool = await ethers.getContractAt("StakePool", "0xfc4ef57FF46eD91aA6597F2b2Ce81099d9B4aff4");
+console.log("质押量:", ethers.formatEther(userInfo.stAmount), "ETH");
+const userInfo = await stakePool.getUserInfo(0, (await ethers.getSigners())[0].address);
+console.log("✅ 质押成功！交易哈希:", tx1.hash);
+await tx1.wait();
+});  value: ethers.parseEther("0.01")const tx1 = await stakePool.stake(0, ethers.parseEther("0.01"), {
+const stakePool = await ethers.getContractAt("StakePool", "0xfc4ef57FF46eD91aA6597F2b2Ce81099d9B4aff4");
